@@ -1,6 +1,6 @@
 Welcome to the PM-PNG wiki!
 > 667-434-3644
->                      Initiating            PLan          Execution             Monitor            Closure
+>                      [Initiating ]            PLan          Execution             Monitor            Closure
 >    
 > 6 Integrat Plan.4:  4.1Dev.Proj.Charter    4.2Dev PMP    4.3Dir Mgr ProjWork   4.4 MC ProjWork    4.6 Close ProjPhase
 >                                                                                4.5 Perf ICC 
